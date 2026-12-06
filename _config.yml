@@ -1,11 +1,11 @@
 # Site settings
-title: Hux Blog
-SEOTitle: 黄玄的博客 | Hux Blog
+title: 阿旭笔记 Blog
+SEOTitle: 阿旭笔记 | fangwish Blog
 header-img: img/home-bg.jpg
-email: huxpro@gmail.com
-description: "这里是 @Hux黄玄 的个人博客，与你一起发现更大的世界 | 要做一个有 swag 的程序员"
-keyword: "黄玄, Hux黄玄, Hux, 鬼栈, huxpro, @huxpro, 黄玄的博客, Hux Blog, 博客, 个人网站, 互联网, Web, JavaScript, React, React Native, 前端, 设计"
-url: "https://huxpro.github.io" # your host, for absolute URL
+email: fangweixu@163.com
+description: "这里是 @fangwish 的个人博客，与你一起发现价值 | 要做一个有 终身成长 的投资者"
+keyword: "维旭, 方维旭, axu, 阿旭, 投资笔记, 投研笔记, 价值投资, 成长股投资, fangwish,fang_wish,博客, 个人网站, 互联网, Web, JavaScript, React, React Native, 前端, 设计"
+url: "https://fangwish.github.io" # your host, for absolute URL
 baseurl: "" # for example, '/blog' if your blog hosted on 'host/blog'
 
 
